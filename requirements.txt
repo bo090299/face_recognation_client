@@ -1,0 +1,17 @@
+# Suratlar we kamera bilen işlemek üçin 
+numpy
+opencv-python
+Pillow
+
+# 3d bilen işlemek (PointCloud, Mesh)
+open3d
+pyrealsense2
+
+# Serwere habarlary ugratmak üçin
+requests
+
+# Maglumatlar we tablitsalar bilen işlemek üçin (если нужно)
+pandas
+
+# Işlemegiň amatly bolmagy üçin
+tqdm
